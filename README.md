@@ -8,7 +8,9 @@ Open **Lab Assignment 5** in the **Week 8–9 Activities** group in Blackboard U
 
 ## Starter Files
 
-- `Main.java`: optional Java entry-point scaffold. Rename or replace it as required by the handout, and use a separate file for each public class.
+- `KineticEnergy.java`
+- `CelsiusTable.java`
+- `FutureValue.java`
 - [AI Use Policy](AI-Use-Policy.md)
 - [GitHub Copilot Use Report](AI-Use-Report.md)
 
